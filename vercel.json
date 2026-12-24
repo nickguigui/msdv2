@@ -6,5 +6,12 @@
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     }
+  ],
+  "redirects": [
+    { "source": "/RPG", "destination": "/RPG/", "permanent": false }
+  ],
+  "rewrites": [
+    { "source": "/RPG/", "destination": "https://nexus-rpg.nickguigui.workers.dev/" },
+    { "source": "/RPG/:path*", "destination": "https://nexus-rpg.nickguigui.workers.dev/:path*" }
   ]
 }
